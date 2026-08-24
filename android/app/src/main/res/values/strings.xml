@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">موعدي</string>
+    <string name="title_activity_main">موعدي</string>
+    <string name="package_name">com.maw3idi.app</string>
+    <string name="custom_url_scheme">com.maw3idi.app</string>
+</resources>

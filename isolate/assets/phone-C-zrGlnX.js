@@ -1,0 +1,1 @@
+function i(e){let t=e.replace(/[^\d]/g,"");return t.startsWith("964")&&(t=t.replace(/^964/,"0")),t.startsWith("00964")&&(t=t.replace(/^00964/,"0")),t}function r(e){return/^07\d{9}$/.test(i(e))}function n(e){const t=i(e);return t.length!==11?e:`${t.slice(0,4)} ${t.slice(4,7)} ${t.slice(7)}`}export{n as f,r as i,i as n};
